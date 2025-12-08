@@ -1,3 +1,6 @@
-## 0.0.1
+## 0.1.0
 
-* TODO: Describe initial release.
+* Initial release
+* Arc-shaped distance sensor visualization widget
+* Zoom controls and customizable detection ranges
+* Color-coded distance display
