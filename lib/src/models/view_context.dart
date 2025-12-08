@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 class ViewContext {
   /// Canvas 중심점 좌표
   final Offset canvasCenter;
-  
+
   /// 확대/축소 배율 (1.0 = 기본)
   final double scale;
 

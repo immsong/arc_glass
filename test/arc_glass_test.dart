@@ -4,7 +4,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:arc_glass/arc_glass.dart';
 
 void main() {
-  testWidgets('ArcGlassViewer renders without error', (WidgetTester tester) async {
+  testWidgets('ArcGlassViewer renders without error', (
+    WidgetTester tester,
+  ) async {
     final viewContext = ValueNotifier<ViewContext>(
       ViewContext(canvasCenter: const Offset(200, 200), scale: 1.0),
     );
@@ -58,11 +60,7 @@ void main() {
   });
 
   test('DistanceInfo stores values correctly', () {
-    final info = DistanceInfo(
-      distance: 5.5,
-      isDetectA: true,
-      isDetectB: false,
-    );
+    final info = DistanceInfo(distance: 5.5, isDetectA: true, isDetectB: false);
 
     expect(info.distance, 5.5);
     expect(info.isDetectA, true);
@@ -70,10 +68,7 @@ void main() {
   });
 
   test('DetectionRange stores values correctly', () {
-    final range = DetectionRange(
-      startDistance: 2.0,
-      endDistance: 10.0,
-    );
+    final range = DetectionRange(startDistance: 2.0, endDistance: 10.0);
 
     expect(range.startDistance, 2.0);
     expect(range.endDistance, 10.0);
