@@ -1,11 +1,11 @@
 name: arc_glass
 description: "A Flutter widget for visualizing arc-shaped distance sensor data."
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/immsong/arc_glass
 repository: https://github.com/immsong/arc_glass
 
 environment:
-  sdk: ^3.9.2
+  sdk: ^3.0.0
   flutter: ">=1.17.0"
 
 dependencies:
